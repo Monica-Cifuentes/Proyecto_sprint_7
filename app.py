@@ -6,6 +6,9 @@ car_data = pd.read_csv("vehicles_us.csv")
 
 st.header('TABLERO INTERACTIVO SOBRE DATOS DE VEHÍCULOS') # Crear el encabezado de la aplicación
 
+st.subheader('Visualizador de datos') # Crear un subencabezado para mostrar los datos
+st.dataframe(car_data, use_container_width=True)
+
 st.subheader('Relación entre el año del modelo, la condición del vehículo y el kilometraje') # Crear un subencabezado
 hist_button = st.button('Año del modelo VS. la condición del vehículo') # crear un botón para construir el histograma
 
